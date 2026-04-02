@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менеджер задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Менеджер задач</h1>
+            <button id="themeToggle">Тёмная тема</button>
+        </div>
+
+        <!-- Поиск -->
+        <input type="text" id="searchInput" placeholder="Поиск по задачам...">
+
+        <!-- Загрузка из API -->
+        <button id="loadApiBtn">Загрузить задачи из API</button>
+
+        <!-- Форма добавления -->
+        <div class="add-form">
+            <input type="text" id="taskInput" placeholder="Текст задачи">
+            
+            <select id="priority">
+                <option value="low">Низкий</option>
+                <option value="medium" selected>Средний</option>
+                <option value="high">Высокий</option>
+            </select>
+            
+            <select id="category">
+                <option value="Учеба">Учеба</option>
+                <option value="Работа">Работа</option>
+                <option value="Личное">Личное</option>
+                <option value="Другое">Другое</option>
+            </select>
+
+            <input type="date" id="deadlineInput">
+
+            <button id="addBtn">Добавить</button>
+        </div>
+
+        <!-- Фильтры -->
+        <div class="filters">
+            <select id="filterStatus">
+                <option value="all">Все задачи</option>
+                <option value="active">Активные</option>
+                <option value="completed">Выполненные</option>
+            </select>
+            
+            <select id="filterCategory">
+                <option value="all">Все категории</option>
+                <option value="Учеба">Учеба</option>
+                <option value="Работа">Работа</option>
+                <option value="Личное">Личное</option>
+                <option value="Другое">Другое</option>
+            </select>
+        </div>
+
+        <!-- Статистика -->
+        <div id="stats" class="stats"></div>
+
+        <!-- Список задач -->
+        <ul id="taskList"></ul>
+
+        <!-- Подвал -->
+        <div class="footer">
+            <button id="clearCompleted">Удалить выполненные</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
